@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Grocery Inventory</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <h1>Retail Tycoon Inventory</h1>
+
+  <h3>Task 1: Add New Product</h3>
+  <form id="productForm">
+    <input id="name" placeholder="Product name" required/>
+    <input id="price" placeholder="Price" step="0.01" type="number" required />
+    <input id="stock" placeholder="Stock" type="number" required />
+    <select id="category" required>
+      <option ></option>
+      <option value="Fruits">Fruits</option>
+      <option value="Vegetables">Vegetables</option>
+      <option value="Dairy">Dairy</option>
+      <option value="Meat">Meat</option>
+      <option value="Bakery">Bakery</option>
+    </select>
+    <button type="submit" id="addBtn">Add Product</button>
+  </form>
+
+  <h3>Task 2: Display Products >> Task 3: Update Stock Quantity >> Task 4: Delete Discontinued Products</h3>
+  
+  <button id="displayBtn">Display Products</button>
+  <img src="sample.png" border="2.5px"/>
+  <ul id="productList">
+  </ul>
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
